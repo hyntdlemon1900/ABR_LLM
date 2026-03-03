@@ -1,0 +1,16 @@
+torch==2.1.0
+numpy==1.24.4
+munch==4.0.0
+openprompt==1.0.1
+transformers==4.34.1
+peft==0.6.2
+
+tensorflow-gpu==1.15
+tensorboard==1.15.0
+tensorboard-plugin-wit==1.8.0
+tflearn==0.5.0
+numba==0.53.1
+gym==0.18.0
+stable-baselines[mpi]==2.10.1
+pandas==1.1.5
+tqdm==4.62.2
